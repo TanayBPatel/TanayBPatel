@@ -6,6 +6,6 @@
 </a>
 
 <p align="center">
-  <strong>Portfolio:</strong> <a href="https://portfolio-gdf9.vercel.app/">My Portfolio</a> — works seamlessly on both <strong>Phone</strong> and <strong>Laptop / PC</strong>
+  <a href="https://portfolio-gdf9.vercel.app/">My portfolio</a> -&gt; Dw works on both phone and PC
 </p>
 
